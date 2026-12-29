@@ -9,6 +9,6 @@
   "scripts": { "test": "node test.js" },
   "keywords": ["scientific-figure", "morandi", "multi-panel", "aesthetic-rules"],
   "license": "MIT",
-  "repository": { "type": "git", "url": "https://github.com/cjnlyr/topjournal-fig-workflow.git" },
+  "repository": { "type": "git", "url": "https://github.com/cjnlyr/topjournal-figure.git" },
   "publishConfig": { "registry": "https://npm.pkg.github.com" }
 }
