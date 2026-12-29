@@ -1,0 +1,14 @@
+{
+  "name": "@cjnlyr/topjournal-figure",
+  "version": "0.1.0",
+  "description": "Morandi multi-panel figure specs and aesthetic rule checks for journal figures. Zero dependencies.",
+  "type": "module",
+  "main": "index.js",
+  "exports": { ".": "./index.js" },
+  "files": ["index.js", "README.md"],
+  "scripts": { "test": "node test.js" },
+  "keywords": ["scientific-figure", "morandi", "multi-panel", "aesthetic-rules"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/cjnlyr/topjournal-fig-workflow.git" },
+  "publishConfig": { "registry": "https://npm.pkg.github.com" }
+}
